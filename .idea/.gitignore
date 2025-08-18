@@ -1,0 +1,52 @@
+# === Build Folders ===
+bin/
+obj/
+out/
+
+# === Rider IDE ===
+.idea/
+*.sln.iml
+
+# === User-specific files ===
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === Visual Studio Code ===
+.vscode/
+
+# === Logs ===
+*.log
+*.tlog
+
+# === NuGet Packages ===
+*.nupkg
+packages/
+# NuGet restore
+*.nuget.props
+*.nuget.targets
+
+# === OS generated files ===
+.DS_Store
+Thumbs.db
+
+# === .NET Core / .NET 8 specifics ===
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# === Rider workspace files ===
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/.name
+
+# === JetBrains Rider caches ===
+.idea/.idea.*.iml
+.idea/modules.xml
+.idea/misc.xml
+.idea/runConfigurations/
+
+# === Optional: Rider code style and settings (share if wanted) ===
+# .editorconfig
